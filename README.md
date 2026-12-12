@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Josh Rafael Chiong 👋
 
-<!--
-**JAY-AR-CHIONG/JAY-AR-CHIONG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate from Ateneo de Zamboanga University (2026), based in Zamboanga City, Philippines. I build web and mobile systems end to end, from database design to the user interface. Open to full-time and remote roles in software development and IT.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** PHP, JavaScript, Python, Java, Dart, C/C++, HTML/CSS
+
+**Frameworks:** Laravel (Blade, Breeze), React.js, Flutter, Tailwind CSS, Bootstrap
+
+**Databases and tools:** MySQL, PostgreSQL, Supabase, Git, GitHub, Docker, Figma
+
+## Projects
+
+**Vehicle Maintenance System (Philippine Army)** - Laravel and React.js system for vehicle tracking, maintenance scheduling and service history.
+
+**RGC Debt Management System** - Laravel, Blade, Tailwind CSS and Docker app for debtor tracking, payments and receipts.
+
+**RGC Inventory and POS System** - Flutter and Dart mobile app for products, sales and stock monitoring.
+
+**ESS Error Registry System** - Laravel modules for authentication, user management and database integration (internship at Emergence System and Solutions).
+
+**Lantaka Room and Event Reservation System** - React and Tailwind CSS front end for AdZU's reservation system.
+
+## Certifications
+
+Security Blue Team: Introduction to Network Analysis, Threat Hunting, and Dark Web Operations (2026)
+
+## Contact
+
+[Portfolio](https://jay-ar-chiong.vercel.app) | [LinkedIn](https://www.linkedin.com/in/josh-rafael-chiong-079810320/) | [Facebook](https://www.facebook.com/Joshrafaelb.chiong) | Email: joshrafael.work@gmail.com
