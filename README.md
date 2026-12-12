@@ -24,9 +24,15 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 ## Certifications
 
-Security Blue Team: Introduction to Network Analysis, Threat Hunting, and Dark Web Operations (2026)
+**Introduction to Network Analysis** - Security Blue Team, April 2026 (Credential ID 656934702)
 
-Google Developer Groups On Campus, Ateneo de Zamboanga University: AIEnhance seminar on generative AI and prompt engineering with Gemini, certificate of participation (2024)
+**Introduction to Dark Web Operations** - Security Blue Team, April 2026 (Credential ID 962508993)
+
+**Introduction to Threat Hunting** - Security Blue Team, April 2026 (Credential ID 248895266)
+
+**Positive Youth Development** - PADAYON: Learning to Earning Pathways (LEaP!), Ateneo de Zamboanga University, March 2025
+
+**AIEnhance: Efficient Use of Generative AI, Unlocking Potentials With Gemini** - Google Developer Groups On Campus, Ateneo de Zamboanga University, October 2024
 
 ## Contact
 
