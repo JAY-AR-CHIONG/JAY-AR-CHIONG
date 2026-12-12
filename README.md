@@ -26,6 +26,8 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 Security Blue Team: Introduction to Network Analysis, Threat Hunting, and Dark Web Operations (2026)
 
+Google Developer Groups On Campus, Ateneo de Zamboanga University: AIEnhance seminar on generative AI and prompt engineering with Gemini, certificate of participation (2024)
+
 ## Contact
 
 [Portfolio](https://jay-ar-chiong.vercel.app) | [LinkedIn](https://www.linkedin.com/in/josh-rafael-chiong-079810320/) | [Facebook](https://www.facebook.com/Joshrafaelb.chiong) | Email: joshrafael.work@gmail.com
