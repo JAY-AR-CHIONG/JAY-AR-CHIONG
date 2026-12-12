@@ -18,9 +18,15 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 **RGC Inventory and POS System** - Flutter and Dart mobile app for products, sales and stock monitoring.
 
-**ESS Error Registry System** - Laravel modules for authentication, user management and database integration (internship at Emergence System and Solutions).
+**ESS Error Registry System** - Laravel modules for authentication, user management and database integration (internship at Emergence Systems and Solutions).
 
 **Lantaka Room and Event Reservation System** - React and Tailwind CSS front end for AdZU's reservation system.
+
+## Experience & recognition
+
+- **On-the-Job Training, 300 hours** - Emergence Systems and Solutions, Zamboanga City (June - July 2025)<br>Built Laravel modules for the ESS Error Registry System: authentication, user management and database integration.
+- **Service-Learning Recognition** - Ateneo de Zamboanga University, SACSI Office and CSITE (!EXCSEED Program), February 2025<br>Recognized for developing a system to improve office-level operations as part of the Database Management course.
+- **B.S. Computer Science** - Ateneo de Zamboanga University, graduated May 22, 2026
 
 ## Certifications
 
