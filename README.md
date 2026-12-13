@@ -32,6 +32,8 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 **Bachelor of Science in Computer Science** - Certificate of graduation, Ateneo de Zamboanga University, May 2026
 
+**Ateneo Music Fest 2025** - Certificate of appreciation, El Consejo Atenista, Ateneo de Zamboanga University, April 2026
+
 **Introduction to Network Analysis** - Security Blue Team, April 2026 (Credential ID 656934702)
 
 **Introduction to Dark Web Operations** - Security Blue Team, April 2026 (Credential ID 962508993)
