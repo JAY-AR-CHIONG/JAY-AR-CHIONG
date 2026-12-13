@@ -30,15 +30,25 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 ## Certifications
 
+**Bachelor of Science in Computer Science** - Certificate of graduation, Ateneo de Zamboanga University, May 2026
+
 **Introduction to Network Analysis** - Security Blue Team, April 2026 (Credential ID 656934702)
 
 **Introduction to Dark Web Operations** - Security Blue Team, April 2026 (Credential ID 962508993)
 
 **Introduction to Threat Hunting** - Security Blue Team, April 2026 (Credential ID 248895266)
 
+**On-the-Job Training (300 hours)** - Emergence Systems and Solutions, July 2025
+
 **Positive Youth Development** - PADAYON: Learning to Earning Pathways (LEaP!), Ateneo de Zamboanga University, March 2025
 
 **AIEnhance: Efficient Use of Generative AI, Unlocking Potentials With Gemini** - Google Developer Groups On Campus, Ateneo de Zamboanga University, October 2024
+
+**Service-Learning in Database Management** - Certificate of participation and recognition, Ateneo de Zamboanga University, February 2025
+
+**Basic Reserve Officer Training Corps** - Philippine Air Force, 6th Air Reserve Center, May 2023
+
+**Marksmanship Award** (3rd highest overall points, male category) - Philippine Air Force, 6th Air Reserve Center, April 2023
 
 ## Contact
 
