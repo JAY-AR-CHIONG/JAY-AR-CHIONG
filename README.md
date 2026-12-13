@@ -52,6 +52,8 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 **Marksmanship Award** (3rd highest overall points, male category) - Philippine Air Force, 6th Air Reserve Center, April 2023
 
+**Certificate of Appreciation, Ateneo Music Festival 2025** - El Consejo Atenista, Ateneo de Zamboanga University, April 2026 (service and dedication during the Ateneo Music Fest 2025)
+
 ## Contact
 
 [Portfolio](https://jay-ar-chiong.vercel.app) | [LinkedIn](https://www.linkedin.com/in/josh-rafael-chiong-079810320/) | [Facebook](https://www.facebook.com/Joshrafaelb.chiong) | Email: joshrafael.work@gmail.com
