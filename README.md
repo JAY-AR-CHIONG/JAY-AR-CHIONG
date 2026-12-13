@@ -42,9 +42,9 @@ Computer Science graduate from Ateneo de Zamboanga University (2026), based in Z
 
 **Positive Youth Development** - PADAYON: Learning to Earning Pathways (LEaP!), Ateneo de Zamboanga University, March 2025
 
-**AIEnhance: Efficient Use of Generative AI, Unlocking Potentials With Gemini** - Google Developer Groups On Campus, Ateneo de Zamboanga University, October 2024
-
 **Service-Learning in Database Management** - Certificate of participation and recognition, Ateneo de Zamboanga University, February 2025
+
+**AIEnhance: Efficient Use of Generative AI, Unlocking Potentials With Gemini** - Google Developer Groups On Campus, Ateneo de Zamboanga University, October 2024
 
 **Basic Reserve Officer Training Corps** - Philippine Air Force, 6th Air Reserve Center, May 2023
 
